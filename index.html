@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Química Interactiva</title>
+    <link rel="stylesheet" href="css/estilo.css" />
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            let modal = document.querySelector("aside.full-modal");
+            setTimeout(() => {
+                modal.style.display = "none";
+            }, 5000);
+        });
+    </script>
+</head>
+
+<body>
+    <header>
+        <section class="brand-section">
+            <img class="brand" src="https://images.pexels.com/photos/28436267/pexels-photo-28436267.jpeg" alt="Logo Química"/>
+            <h1>Química Interactiva</h1>
+        </section>
+        <nav>
+            <ul>
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#experimentos">Experimentos</a></li>
+                <li><a href="#laboratorio">Laboratorio</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-panel" id="hero">
+            <picture>
+                <img src="https://images.pexels.com/photos/25626509/pexels-photo-25626509.jpeg" alt="Laboratorio químico" />
+            </picture>
+            <div class="hero-action center">
+                <p>Descubre el fascinante mundo de la Química</p>
+                <button>Explorar</button>
+            </div>
+        </section>
+
+        <section class="card-holder" id="experimentos">
+            <div class="card">
+                <div class="card-header">
+                     <img src="https://images.pexels.com/photos/2280571/pexels-photo-2280571.jpeg" alt="card 1" />
+                    <span class="card-header-label">Reacciones Ácido-Base</span>
+                </div>
+                <div class="card-body">
+                    <p>Aprende cómo los ácidos y las bases reaccionan entre sí y cómo neutralizarlos.</p>
+                </div>
+                <div class="card-footer right">
+                    <button>Ver más</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                     <img src="https://images.pexels.com/photos/3938023/pexels-photo-3938023.jpeg" alt="card 1" />
+                    <span class="card-header-label">Electrólisis del agua</span>
+                </div>
+                <div class="card-body">
+                    <p>Explora cómo separar el hidrógeno y oxígeno del agua usando electricidad.</p>
+                </div>
+                <div class="card-footer right">
+                    <button>Ver más</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                     <img src="https://images.pexels.com/photos/3938022/pexels-photo-3938022.jpeg" alt="card 1" />
+                    <span class="card-header-label">Cromatografía</span>
+                </div>
+                <div class="card-body">
+                    <p>Separa mezclas complejas de forma visual con esta técnica fascinante.</p>
+                </div>
+                <div class="card-footer right">
+                    <button>Ver más</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <section>
+            &copy; 2025 Química Interactiva. Todos los derechos reservados.
+        </section>
+    </footer>
+
+    <aside class="full-modal">
+  <section class="center">
+    <div class="atom">
+      <!-- Núcleo con protones y neutrones -->
+      <div class="nucleus">
+        <div class="proton"></div>
+        <div class="neutron"></div>
+        <div class="proton"></div>
+        <div class="neutron"></div>
+      </div>
+
+      <!-- Órbitas con electrones -->
+      <div class="orbit orbit1">
+        <div class="electron"></div>
+      </div>
+      <div class="orbit orbit2">
+        <div class="electron"></div>
+      </div>
+      <div class="orbit orbit3">
+        <div class="electron"></div>
+      </div>
+    </div>
+  </section>
+</aside>
+</body>
+</html>
+
+
+
+
+

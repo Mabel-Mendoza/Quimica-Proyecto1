@@ -1,0 +1,266 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #082b4d;
+    color: white;
+    padding: 1rem;
+}
+
+header section img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.brand-section {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.brand {
+    width: 60px;
+    height: 60px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    transition: background 0.5s;
+}
+nav a:hover {
+    background-color: #145fa3;
+}
+main {
+    flex: 1;
+}
+.hero-panel img {
+    width: 100%;
+    height: 60vh;
+    object-fit: cover;
+}
+.hero-action {
+    position: absolute;
+    background-color: rgba(255,255,255,0.9);
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: center;
+    width: 400px;
+    font-size: 1.4rem;
+    transform: translate(-50%, -50%);
+}
+.hero-action.center {
+    top: 50%;
+    left: 50%;
+}
+.hero-action button {
+    margin-top: 1rem;
+    padding: 0.8rem 1.5rem;
+    background-color: #0d4ea6;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 2px 2px 5px #000;
+    font-size: 1rem;
+}
+.card-holder {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 2rem;
+}
+.card {
+    background-color: #d1ecff;
+    border: 1px solid #96c2e0;
+    border-radius: 6px;
+    width: 300px;
+    box-shadow: 2px 2px 4px #aaa;
+}
+.card-header {
+    background-color: #145fa3;
+    color: white;
+    padding: 1rem;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    font-weight: bold;
+}
+
+.card .card-header img {
+    width:100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+.card-body {
+    padding: 1rem;
+    font-size: 1rem;
+}
+.card-footer {
+    padding: 1rem;
+    text-align: right;
+}
+.card-footer button {
+    padding: 0.5rem 1rem;
+    background-color: #0d4ea6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 1px 1px 3px #000;
+}
+footer {
+    background-color: #082b4d;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+
+aside.full-modal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0,0,0,0.8);
+    z-index: 9999;
+}
+
+.full-modal section .loader {
+    border: 4px dotted #a47864;
+    border-top: 4px solid #a47864;
+    width: 64px;
+    height: 64px;
+    border-radius:50%;
+    animation: rotateLoader 6.7s infinite;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.atom {
+  width: 150px;
+  height: 150px;
+  position: relative;
+}
+
+.nucleus {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 40px;
+  height: 40px;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  justify-content: center;
+  align-items: center;
+}
+
+.proton, .neutron {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+}
+
+.proton {
+  background-color: #ff4d4d;
+  box-shadow: 0 0 6px #ff4d4d;
+}
+
+.neutron {
+  background-color: #4d79ff;
+  box-shadow: 0 0 6px #4d79ff;
+}
+
+.orbit {
+  position: absolute;
+  border: 1px solid rgba(100, 100, 100, 0.3);
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.orbit1 {
+  width: 100px;
+  height: 40px;
+  animation: spin1 3s linear infinite;
+}
+
+.orbit2 {
+  width: 80px;
+  height: 100px;
+  animation: spin2 5s linear infinite;
+}
+
+.orbit3 {
+  width: 120px;
+  height: 80px;
+  animation: spin3 6s linear infinite;
+}
+
+.electron {
+  width: 10px;
+  height: 10px;
+  background-color: #333;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 8px #444;
+}
+
+@keyframes spin1 {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to   { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+@keyframes spin2 {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to   { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+@keyframes spin3 {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to   { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+
+
+
+
+
+
